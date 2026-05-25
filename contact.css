@@ -1,0 +1,311 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.x1 {
+    display: flex;
+    justify-content: space-between;
+    background-color: #999;
+    padding: 5px;
+}
+
+#a1 a {
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+}
+
+#aa1:hover {
+    color: orangered;
+}
+
+#aa2:hover {
+    color: orangered;
+}
+
+.x2 {
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 30px;
+    position: sticky;
+    top: 0;
+    background-color: white;
+}
+
+.munabhai {
+    display: none;
+    color: #999;
+}
+
+@media screen and (min-width:0) and (max-width:600px) {
+    .munabhai {
+        display: block;
+        display: flex;
+        /* padding: 5px; */
+        justify-content: space-evenly;
+    }
+
+    .munabhai a {
+        margin: 5px;
+        text-decoration: none;
+        /* padding-left: 25px; */
+        color: #999;
+        padding: 5px;
+        transition: 0.5s ease-in-out;
+        border-top-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+    }
+    .munabhai a:hover{
+    color: white;
+    background-color: orangered;
+    padding: 5px;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    }
+
+    .x2 {
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+    .a3 {
+        display: none;
+    }
+
+}
+
+.a3 {
+    padding: 20px;
+}
+
+
+#pricing {
+    color: white;
+    background-color: orangered;
+    padding: 20px 25px;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.b2 {
+    text-decoration: none;
+    padding-left: 25px;
+    color: #999;
+    padding: 20px 25px;
+    transition: 0.5s ease-in-out;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.b2:hover {
+    color: white;
+    background-color: orangered;
+    padding: 20px 25px;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.backimg {
+    background: url(../images/inner-bg\ \(2\).jpg);
+    height: 60vh;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    font-size: 40px;
+    padding-left: 30px;
+    justify-content: center;
+    flex-direction: column;
+    /* align-items: center; */
+}
+
+.yuyvz {
+    display: flex;
+    flex-direction: column;
+    width: 100vh;
+    padding: 10px;
+    margin-top: 5px;
+    font-size: 20px;
+    margin-bottom: 5px;
+    background-color: transparent;
+    /* border-color: none; */
+        /* color: white; */
+}
+
+.contactusmain1 {
+    background: url(../images/pexels-rpnickson-2559941.jpg);
+    /* height: ; */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    /* background-color: hotpink; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hiihello {
+    background: rgba(0, 0, 0, 0.75);
+    box-shadow: 0 5px 14px rgba(250, 252, 250, 0.1);
+    background: url(../images/pexels-rpnickson-2559941.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    margin: 20px;
+    padding: 20px 30px;
+    /* background-color: #a8cfe0; */
+    border-radius: 20px;
+    transition: 0.7s ease-in-out;
+}
+
+.hiihello:hover {
+    transform: scale(1.09);
+}
+
+#altufaltu {
+    text-align: center;
+    height: 200px;
+    width: 100vh;
+    background-color: transparent;
+    font-size: 20px;
+    text-align: center;
+}
+
+.balakhaihmm {
+    /* background-color: green; */
+    height: 100px;
+    width: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.lalamala {
+    background-color: orangered;
+    padding: 20px 30px;
+    color: white;
+    font-size: 20px;
+    border: 3px solid orangered;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.lalamala:hover {
+    background-color: #999;
+    border: 3px solid orangered;
+}
+.tetimonialsfather{
+    /* display: flex; */
+    /* justify-content: center; */
+    /* align-items: center; */
+    /* flex-direction: column; */
+    height: 100vh;
+    background-color: #999;
+}
+.babycall2{
+    display: inline;
+    height: 100%;
+    width: 100%;
+    background-color: #999 ;
+}
+
+.tetimonialsfather-chid1{
+    /* position: relative; */
+    /* top: 80px; */
+    border-top-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    margin-top: 150PX;
+    margin-left: 200px;
+    height: 100px;
+    width: 150vh;
+    background-color: white;
+    padding-left: 40px;
+}
+#rajatudas{
+    height: 150px;
+    width: 150px;
+    /* display: inline-block; */
+    margin-top: 40px;
+    margin-right: 30px;
+    border-radius: 50%;
+}
+.lastpage{
+    background-color: black;
+    height: 70vh;
+    width: 100%;
+    display: flex;
+    padding: 30px;
+    justify-content: space-between;
+    /* align-items: center; */
+
+}
+.lastpage-child1 p{
+    color: #999;
+}
+.lastpage-child1{
+    width: 50%;
+    height: 100%;
+}
+.lastpage-child2 h3 a:hover{
+    color: orangered;
+    /* transform:translateX(10px); */
+    padding-left: 30px;
+}
+.lastpage-child2 h3 a{
+    /* position: absolute; */
+    text-decoration: none;
+    color: white;
+    transition: 0.5s ease-in-out;
+    /* white; */
+}
+.lastpage-child2 p{
+    color: #999;
+}
+.lastpage-child2{
+    width: 50%;
+    height: 100%;
+    margin-left: 200px;
+    display: flex;
+    flex-direction: column;
+    /* text-align: right; */
+    /* justify-content: right; */
+    /* align-items: center; */
+}
+
+.bigbabyofyou {
+    background: url(../images/bugati.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    margin: 30px;
+    display: flex;
+    background-color: white;
+    border-radius: 30px;
+    box-shadow: 0 5px 14px rgba(250, 252, 250, 0.1);
+}
+
+.contactusmain-child23 {
+    background: url(../images/bugati.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    box-shadow: 0 5px 14px rgba(250, 252, 250, 0.1);
+    background-color: white;
+    color: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 30px;
+}
+
+.contactusmain-child23 p {
+    color: orangered;
+    font-size: 20px;
+}
+
+.contactusmain-child23 span {
+    color: yellow;
+}

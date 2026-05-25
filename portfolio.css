@@ -1,0 +1,100 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.x1{
+    display: flex;
+    justify-content: space-between;
+    background-color: #999;
+    padding: 5px;
+}
+#a1 a{
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+}
+#aa1:hover{
+    color: orangered;
+}
+#aa2:hover{
+    color: orangered;
+}
+.x2{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 30px;
+}
+
+.munabhai {
+    display: none;
+    color: #999;
+}
+
+@media screen and (min-width:0) and (max-width:600px) {
+    .munabhai {
+        display: block;
+        display: flex;
+        /* padding: 5px; */
+        justify-content: space-evenly;
+    }
+
+    .munabhai a {
+        margin: 5px;
+        text-decoration: none;
+        /* padding-left: 25px; */
+        color: #999;
+        padding: 5px;
+        transition: 0.5s ease-in-out;
+        border-top-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+    }
+    .munabhai a:hover{
+    color: white;
+    background-color: orangered;
+    padding: 5px;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    }
+
+    .x2 {
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+    .a3 {
+        display: none;
+    }
+
+}
+.a3{
+    padding: 20px;
+}
+#pricing{
+    color: white; 
+    background-color: orangered; 
+    padding: 20px 25px;
+    border-top-left-radius: 20px; 
+    border-bottom-right-radius: 20px;
+}
+.b2{
+    text-decoration: none;
+    padding-left: 25px;
+    color: #999;
+    padding:  20px 25px;
+    transition: 0.5s ease-in-out;
+    border-top-left-radius: 20px; 
+    border-bottom-right-radius: 20px;
+}
+.b2:hover{
+    color: white; 
+    background-color: orangered; 
+    padding: 20px 25px;
+    border-top-left-radius: 20px; 
+    border-bottom-right-radius: 20px;
+}
+.backimg{
+    background: url(../images/innerpage.jpg);
+    height: 60vh;
+    background-size: cover;
+    background-position: center;
+}
